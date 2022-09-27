@@ -1,0 +1,1 @@
+The default configuration file can be found [here](https://github.com/Fer-Jg/TwitchMC/blob/main/src/main/resources/config.yml).
