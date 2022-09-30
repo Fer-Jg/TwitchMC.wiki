@@ -1,10 +1,10 @@
 Here's the basic explanation for the installation process:
 
-## Dependencies:
+## Dependencies
 
 There are no required dependencies for now.
-
-## Installation:
+ 
+## Installation
 
 1. Drop the plugin into your `/plugins` folder.
 2. Restart your server.
